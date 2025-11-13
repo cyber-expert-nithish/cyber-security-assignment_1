@@ -1,0 +1,18 @@
+# Nmap 7.94 scan initiated Thu Nov 13 14:40:32 2025 as: nmap -sS -sV --open -oN scan_results.txt 10.135.23.74/24
+Nmap scan report for 10.135.23.10
+Host is up (0.0013s latency).
+Not shown: 999 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT     STATE SERVICE VERSION
+3306/tcp open  mysql   MySQL (unauthorized)
+MAC Address: 50:84:92:C1:1B:C8 (Intel Corporate)
+
+Nmap scan report for 10.135.23.44
+Host is up (0.0025s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  dnsmasq 2.51
+MAC Address: 3E:C9:93:72:21:4C (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 13 14:40:46 2025 -- 256 IP addresses (3 hosts up) scanned in 14.06 seconds
